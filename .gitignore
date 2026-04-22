@@ -1,0 +1,62 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+*.local
+
+# Log Files
+*.log
+
+# Android Studio
+*.iml
+.idea/
+.idea/misc.xml
+.idea/modules.xml
+.idea/vcs.xml
+.idea/caches/
+.idea/deviceManager.xml
+.idea/deviceStreaming.xml
+*.workspace.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# External native build files
+*.ndk
+*.cxx/
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android ProGuard files
+*.pro
+
+# Lint
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
